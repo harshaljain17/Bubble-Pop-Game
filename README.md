@@ -2,7 +2,7 @@
 A fast-paced, interactive web-based game built with Vanilla JavaScript, HTML5, and CSS3. The goal is simple: match the "Hit" number by clicking bubbles as fast as you can before the timer runs out!
 
 🚀 Live Demo
-Check out the game in action here: [Your Link Here]
+Check out the game in action here: https://harshaljain17.github.io/Bubble-Pop-Game/
 
 ✨ Features
 Dynamic Board Generation: The bubble grid automatically calculates and fills the entire screen area, regardless of your device's resolution.
